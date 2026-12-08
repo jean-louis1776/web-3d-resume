@@ -59,14 +59,13 @@ const About = () => {
           (Georgia).
         </p>
 
-        <Tilt className="xs:w-[350px] xs:h-[350px] w-full h-full m-auto max-[1000px]:my-14">
-          <div data-cursor className="xs:w-[350px] w-full green-pink-gradient p-[1px] rounded-[20px] shadow-card">
-            <div
-              className="bg-tertiary rounded-[20px] min-h-[250px] flex justify-evenly items-center flex-col overflow-hidden">
+        <Tilt className="w-full max-w-[350px] shrink-0 self-center mx-auto max-[1000px]:my-14">
+          <div data-cursor className="green-pink-gradient p-[1px] rounded-[20px] shadow-card">
+            <div className="about-photo overflow-hidden rounded-[20px]">
               <img
                 src={me}
                 alt="MyPhoto"
-                className="w-full h-full object-contain"
+                className="block w-full aspect-[1024/1200] object-cover object-[center_12%]"
               />
             </div>
           </div>

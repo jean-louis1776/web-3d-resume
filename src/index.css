@@ -59,6 +59,13 @@
   background: -webkit-linear-gradient(-90.13deg, #00cea8 1.9%, #bf61ff 97.5%);
 }
 
+.about-photo {
+  background:
+    radial-gradient(ellipse 80% 55% at 22% 38%, rgba(0, 206, 168, 0.45), transparent 70%),
+    radial-gradient(ellipse 75% 60% at 82% 42%, rgba(145, 94, 255, 0.55), transparent 68%),
+    #151030;
+}
+
 /* the two accents for tags and small text: teal and violet */
 .teal-text-gradient {
   background: linear-gradient(to top, #00cea8, #5ef2d6);
